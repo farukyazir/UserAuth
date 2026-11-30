@@ -1,0 +1,292 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.register_container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color:#9ed3a9;
+  min-height: 100vh;
+}
+.register_card{
+  width: 400px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+  gap: 10px;
+}
+.register_header{
+  text-align: center;
+  color: #045222;
+}
+.register_input_container{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  padding: 10px;
+  
+  
+}
+.register_input_box{
+  width: 100%;
+  position: relative;
+}
+.register_input_box input{
+  padding-left: 45px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  width: 100%;
+  height: 45px;
+  box-sizing: border-box;
+  font-size:15px;
+  margin-bottom: 10px;
+}
+.input_icon{
+  position: absolute;
+  left: 14px;
+  top: 25%;
+}
+.register_input_box button{
+  border-radius: 5px;
+  border: 1px solid grey;
+  width: 100%;
+  height: 45px;
+  box-sizing: border-box;
+  font-size:15px;
+  background-color: #045222;
+  color: white;
+}
+.register_icon{
+  position: absolute;
+  color: white;
+  left: 115px;
+  top: 25%;
+}
+.login_link{
+  color: #045222;
+}
+.login_container{
+  height: 100vh;
+  background-color: #9ed3a9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login_card{
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15) ;
+}
+.login_header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #045222;
+}
+.login_input_box{
+  width: 100%;
+  position :relative;
+}
+.login_input_box input{
+   padding-left: 45px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  width: 100%;
+  height: 45px;
+  box-sizing: border-box;
+  font-size:15px;
+  margin-bottom: 10px;
+}
+.login_input_icon{
+  position: absolute;
+  left: 14px;
+  top: 13px;
+}
+.login_remember{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px ;
+}
+.login_form button{
+  border-radius: 5px;
+  border: 1px solid grey;
+  width: 100%;
+  height: 45px;
+  box-sizing: border-box;
+  font-size:15px;
+  background-color: #045222;
+  color: white;
+  margin: 10px 0px;
+}
+.login_card p{
+  text-align: center;
+}
+.forgot_password_link{
+  color: #045222;
+}
+.register_link{
+  color: #045222;
+}
+.navbar_container{
+  height: 100vh;
+  background-color: #9ed3a9;
+}
+.navbar_container navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10px;
+  background-color: #045222;
+  color: white;
+}
+.navlinks{
+  display: flex;
+  gap: 20px;
+}
+.logout_link{
+  color: white;
+}
+.welcome_msg{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.forgotpass_container{
+  background-color: #9ed3a9;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgotpass_card{
+  background-color: white;
+  width: fit-content;
+  padding: 20px;
+  border-radius: 10px;
+}
+.forgotpass_card form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.forgotpass_input{
+  padding-left: 45px;
+  height: 45px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  font-size: 15px;
+}
+.forgotpass_inputbox{
+  position: relative;
+  width: 100%;
+}
+.forgotpass_mail_icon{
+  position: absolute;
+  top: 25%;
+  left: 15px;
+}
+.forgot_button_container{
+  position: relative;
+  width: 100%;
+  
+}
+.forgotpass_submit_button{
+  padding-left: 45px;
+  height: 45px;
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: #045222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.send_icon{
+  position: absolute;
+  top: 25%;
+  left: 29%;
+  color: white;
+}
+.back_button_container{
+  display: flex;
+  gap: 5px;
+}
+.back_button,.back_icon{
+  color: #045222;
+  text-decoration: none;
+}
+.resetpass_container{
+  height: 100vh;
+  background-color: #9ed3a9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.resetpass_card{
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.resetpass_header{
+  margin-bottom: 10px;
+  color: #045222;
+  text-align: center;
+}
+.resetpass_input_box{
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.resetpass_input,.resetpass_confirm_input{
+  padding-left: 45px;
+  height: 35px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  font-size: 14px;
+}
+.resetpass_lock_icon{
+  position: absolute;
+  top: 25%;
+  left: 10%;
+}
+.resetpass_submit_btn{
+  padding: 10px;
+  width: 100%;
+  background-color: #045222;
+  color: white;
+
+}
+.resetpass_btn_box{
+  position: relative;
+}
+.resetpass_refresh_icon{
+  position: absolute;
+  left:18% ;
+  color: white;
+}
+.resetpass_back_box{
+  display: flex;
+  gap: 5px;
+  text-align: center;
+  align-items: center;
+  margin-top: 10px;
+}
+.resetpass_back_link{
+  color: #045222;
+  text-decoration: none;
+}
+.resetpass_back_icon{
+  color: #045222;
+}
