@@ -151,6 +151,7 @@
   color: white;
 }
 .navlinks{
+  color: white;
   display: flex;
   gap: 20px;
 }
@@ -289,4 +290,81 @@
 }
 .resetpass_back_icon{
   color: #045222;
+}
+.profile_container{
+  background-color: #9ed3a9;
+  height: 100vh;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile_card{
+  background-color: white;
+  width: fit-content;
+  padding: 20px;
+  border-radius: 10px;
+}
+.profile_header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: #045222;
+  padding: 5px 50px;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+.profileuser_icon{
+  border: 1px solid white;
+  border-radius: 50%;
+  background-color: aliceblue;
+  color:black ;
+}
+.profile_user_info{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid green;
+  margin-bottom: 10px;
+}
+.profile_avator{
+  border: 3px solid green;
+  border-radius: 50%;
+  height: 150px;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+}
+.profile_username{
+  margin-bottom: 5px;
+}
+.profile_details{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.profile_detail_item{
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid green;
+  border-radius: 10px;
+  padding: 5px;
+  box-sizing: border-box;
+  width: 100%;
+}
+.profile_back_container{
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 5px;
+  color: #045222;
+}
+.profile_back_link{
+  color: #045222;
+  text-decoration: none;
 }

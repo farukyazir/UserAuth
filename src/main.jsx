@@ -8,7 +8,6 @@ import { ToastContainer } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
 
 axios.defaults.baseURL = "https://userauthbe.onrender.com/api/auth";
-
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />
